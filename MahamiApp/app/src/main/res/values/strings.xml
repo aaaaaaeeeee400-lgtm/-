@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مهامي</string>
+    <string name="app_subtitle">نظّم يومك ببساطة</string>
+    <string name="hint_new_task">اكتب مهمة جديدة…</string>
+    <string name="add_task">إضافة</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_active">قيد التنفيذ</string>
+    <string name="filter_done">مكتملة</string>
+    <string name="clear_completed">مسح المكتملة</string>
+    <string name="empty_title">لا توجد مهام حالياً</string>
+    <string name="empty_subtitle">أضف أول مهمة لك بالأعلى لتبدأ يومك!</string>
+    <string name="progress_format">أنجزت %1$d من %2$d مهام</string>
+    <string name="delete_task">حذف المهمة</string>
+    <string name="task_empty_error">الرجاء كتابة نص المهمة أولاً</string>
+    <string name="cleared_message">تم مسح %1$d مهام مكتملة</string>
+</resources>
